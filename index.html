@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="深科技(000021.SZ)深度研究：存储封测赛道龙头，HBM3唯一内地量产企业。含财务数据分析、股价走势、业绩预测。">
+<meta name="keywords" content="深科技,000021,存储封测,HBM3,半导体,A股,投资分析">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="深科技(000021.SZ) 深度研究报告 — 存储封测赛道龙头">
+<meta property="og:description" content="覆盖主业分析、财务数据、业绩预测、股价走势、机构观点及风险提示。">
+<meta property="og:type" content="article">
+<meta name="twitter:card" content="summary_large_image">
+<title>深科技(000021.SZ) 深度研究分析报告</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: #f0f2f5; font-family: -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif; color: #2c3e50; line-height: 1.8; }
+.header { background: linear-gradient(135deg, #0a1628 0%, #1a237e 50%, #283593 100%); color: white; padding: 50px 20px 40px; text-align: center; position: relative; overflow: hidden; }
+.header::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle at 30% 50%, rgba(255,255,255,0.03) 0%, transparent 50%); }
+.header h1 { font-size: 2.2em; margin-bottom: 6px; letter-spacing: 2px; position: relative; }
+.header .stock-code { font-size: 1.1em; opacity: 0.75; margin-bottom: 6px; position: relative; }
+.header .subtitle { font-size: 1em; opacity: 0.85; position: relative; }
+.header .date { margin-top: 10px; font-size: 0.85em; opacity: 0.55; position: relative; }
+.container { max-width: 1100px; margin: 0 auto; padding: 25px 20px; }
+.section { background: white; border-radius: 16px; padding: 30px 32px; margin-bottom: 24px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+.section h2 { font-size: 1.45em; margin-bottom: 18px; padding-bottom: 8px; border-bottom: 3px solid #5C6BC0; display: inline-block; }
+.section h3 { font-size: 1.15em; margin: 18px 0 10px; color: #1a237e; }
+.chart-container { width: 100%; max-width: 920px; margin: 18px auto; border-radius: 8px; overflow: hidden; }
+.chart-container svg { display: block; width: 100%; height: auto; }
+table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 0.88em; }
+th { background: #1a237e; color: white; padding: 10px 8px; text-align: left; font-weight: 500; }
+td { padding: 9px 8px; border-bottom: 1px solid #eee; }
+tr:hover { background: #f5f5ff; }
+.tag { display: inline-block; padding: 2px 10px; border-radius: 10px; font-size: 0.78em; font-weight: bold; }
+.tag-high { background: #c8e6c9; color: #1b5e20; }
+.tag-mid { background: #fff9c4; color: #f57f17; }
+.tag-low { background: #ffcdd2; color: #b71c1c; }
+.tag-blue { background: #bbdefb; color: #0d47a1; }
+.tag-purple { background: #e1bee7; color: #4a148c; }
+.insight-box { background: #e8eaf6; border-left: 4px solid #5C6BC0; padding: 13px 18px; margin: 14px 0; border-radius: 0 8px 8px 0; }
+.insight-box.warn { background: #fff8e1; border-left-color: #ffa000; }
+.insight-box.danger { background: #fbe9e7; border-left-color: #d84315; }
+.insight-box.success { background: #e8f5e9; border-left-color: #2e7d32; }
+.footer { text-align: center; padding: 30px; color: #7f8c8d; font-size: 0.82em; }
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; }
+@media (max-width: 768px) { .grid-2, .grid-3 { grid-template-columns: 1fr; } }
+.kpi { text-align: center; padding: 18px 12px; background: #fafafa; border-radius: 12px; border: 1px solid #eee; }
+.kpi .num { font-size: 1.6em; font-weight: bold; color: #1a237e; }
+.kpi .num.green { color: #2e7d32; }
+.kpi .num.red { color: #c62828; }
+.kpi .label { font-size: 0.82em; color: #666; margin-top: 4px; }
+.kpi .change { font-size: 0.85em; font-weight: bold; }
+.keyword { display: inline-block; background: #e8eaf6; padding: 3px 12px; border-radius: 16px; font-size: 0.82em; margin: 2px; border: 1px solid #c5cae9; }
+.disclaimer { background: #fff8e1; border: 1px solid #ffe082; padding: 13px 18px; border-radius: 8px; font-size: 0.82em; color: #795548; margin-top: 16px; }
+.progress-bar { height: 10px; border-radius: 5px; background: #eceff1; overflow: hidden; margin: 4px 0; }
+.progress-fill { height: 100%; border-radius: 5px; transition: width 0.3s; }
+.two-col { display: flex; gap: 24px; flex-wrap: wrap; }
+.two-col > div { flex: 1; min-width: 280px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>📊 深科技(000021.SZ) 深度报告</h1>
+  <div class="stock-code">深圳长城开发科技股份有限公司 | 深交所主板</div>
+  <div class="subtitle">存储封测龙头 · HBM3 内地唯一量产标的 · AI 国产替代核心受益</div>
+  <div class="date">报告日期：2026年6月30日</div>
+</div>
+
+<div class="container">
+
+<!-- ========== 摘要 ========== -->
+<div class="section">
+  <h2>报告摘要</h2>
+  <p style="font-size:1.02em;margin-bottom:14px;">
+    深科技是中国电子（CEC）旗下核心上市平台，近40年电子产品制造经验。
+    公司以<strong>存储半导体封测</strong>为核心增长引擎，叠加<strong>高端制造（EMS）</strong>基本盘和<strong>计量智能终端</strong>利润安全垫，形成独特的"三主业"协同格局。
+    2025年归母净利润<strong>11.36亿元（+22.07%）</strong>，2026Q1净利润<strong>2.42亿元（+35.35%）</strong>，增长势头强劲。
+    <strong>HBM3量产能力</strong>使其成为A股稀缺标的——全球仅4家企业具备此能力，深科技为内地唯一。
+  </p>
+  <div class="grid-2" style="margin-top:16px;">
+    <div class="insight-box">
+      <strong>🏆 核心赛道</strong><br>
+      存储芯片封测 — 国内独立DRAM封测市占率<strong>第1（>30%）</strong>
+    </div>
+    <div class="insight-box success">
+      <strong>🚀 增长引擎</strong><br>
+      2026Q1净利润+35.35%，存储封测收入同比+16.16%
+    </div>
+    <div class="insight-box warn">
+      <strong>⚠️ 需关注风险</strong><br>
+      当前股价58.86元已超机构目标价，TTM PE约66倍
+    </div>
+    <div class="insight-box">
+      <strong>💡 核心看点</strong><br>
+      HBM3量产、DDR5封测国内第一、14.7亿扩产落地
+    </div>
+  </div>
+</div>
+
+<!-- ========== 关键指标 ========== -->
+<div class="section">
+  <h2>关键财务指标一览</h2>
+  <div class="grid-3">
+    <div class="kpi">
+      <div class="num green">157.47亿</div>
+      <div class="label">2025年营收</div>
+      <div class="change" style="color:#2e7d32;">+6.21%</div>
+    </div>
+    <div class="kpi">
+      <div class="num green">11.36亿</div>
+      <div class="label">2025年归母净利润</div>
+      <div class="change" style="color:#2e7d32;">+22.07%</div>
+    </div>
+    <div class="kpi">
+      <div class="num green">37.24亿</div>
+      <div class="label">2026Q1营收</div>
+      <div class="change" style="color:#2e7d32;">+10.67%</div>
+    </div>
+    <div class="kpi">
+      <div class="num green">2.42亿</div>
+      <div class="label">2026Q1归母净利润</div>
+      <div class="change" style="color:#2e7d32;">+35.35%</div>
+    </div>
+    <div class="kpi">
+      <div class="num">927亿</div>
+      <div class="label">总市值（2026.6.29）</div>
+      <div class="change" style="color:#c62828;">PE(TTM) ~66x</div>
+    </div>
+    <div class="kpi">
+      <div class="num">58.86元</div>
+      <div class="label">最新股价（2026.6.29）</div>
+      <div class="change" style="color:#c62828;">年初至今 +135%</div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 细分赛道定位 ========== -->
+<div class="section">
+  <h2>细分赛道定位</h2>
+  <p>深科技横跨三大主业，核心增长引擎为<strong>存储芯片封测</strong>，在A股半导体板块中定位独特。</p>
+
+  <h3>🏭 三大主业构成（2025年）</h3>
+  <div style="margin:12px 0;">
+    <div><strong>高端制造（EMS）</strong> 85.35亿 <span style="color:#666;font-size:0.85em;">（54.2%）</span></div>
+    <div class="progress-bar"><div class="progress-fill" style="width:54%;background:#7986cb;"></div></div>
+    <div style="margin-top:10px;"><strong>存储半导体封测 ⭐</strong> 40.91亿 <span style="color:#666;font-size:0.85em;">（26.0%）</span> <span class="tag tag-high">核心增长</span></div>
+    <div class="progress-bar"><div class="progress-fill" style="width:26%;background:#4db6ac;"></div></div>
+    <div style="margin-top:10px;"><strong>计量智能终端</strong> 30.21亿 <span style="color:#666;font-size:0.85em;">（19.2%）</span></div>
+    <div class="progress-bar"><div class="progress-fill" style="width:19%;background:#ffb74d;"></div></div>
+  </div>
+
+  <h3>📊 细分赛道竞争优势</h3>
+  <table>
+    <tr><th>赛道</th><th>地位</th><th>竞争壁垒</th><th>成长性</th></tr>
+    <tr>
+      <td><strong>存储封测</strong></td>
+      <td>国内独立DRAM封测<span class="tag tag-high">第1</span><br>全球HBM3量产<span class="tag tag-purple">内地唯一</span></td>
+      <td>DDR5/LPDDR5/UFS3.1先进工艺<br>16层堆叠量产，良率98.2%</td>
+      <td><span class="tag tag-high">高增长</span><br>2025年+16.16%</td>
+    </tr>
+    <tr>
+      <td><strong>EMS</strong></td>
+      <td>全球EMS百强<br>华为昇腾服务器代工</td>
+      <td>CEC旗下核心EMS平台<br>全球第二硬盘磁头制造商</td>
+      <td><span class="tag tag-mid">稳健</span><br>2025年+2.93%</td>
+    </tr>
+    <tr>
+      <td><strong>计量智能终端</strong></td>
+      <td>海外欧洲市占率<span class="tag tag-blue">第一梯队</span></td>
+      <td>国家电网合作<br>欧洲/南美市场突破</td>
+      <td><span class="tag tag-mid">稳健</span><br>2025年+2.91%</td>
+    </tr>
+  </table>
+
+  <div class="insight-box success" style="margin-top:14px;">
+    <strong>核心定位：</strong> 深科技是A股中唯一同时具备<strong>存储封测先进工艺</strong>和<strong>HBM3量产能力</strong>的标的。全球仅三星、SK海力士/日月光、安靠、深科技4家企业具备HBM3规模化量产能力——深科技是其中<strong>唯一的中国内地企业</strong>。深度绑定长鑫存储（包揽六成以上委外封测）、长江存储（三成以上高端闪存订单），同时通过英伟达HBM3认证并批量供货。
+  </div>
+</div>
+
+<!-- ========== 财务趋势 - SVG图表 ========== -->
+<div class="section">
+  <h2>财务趋势分析</h2>
+  <p>近五年营收与归母净利润趋势（2021-2025）</p>
+
+  <div class="chart-container">
+    <svg viewBox="0 0 820 380" xmlns="http://www.w3.org/2000/svg" style="background:#fafafa;border-radius:8px;">
+      <!-- 标题 -->
+      <text x="410" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#333">营收与归母净利润趋势（2021-2025）</text>
+
+      <!-- Y轴标签（营收） -->
+      <text x="38" y="60" text-anchor="end" font-size="11" fill="#666">200亿</text>
+      <line x1="45" y1="56" x2="780" y2="56" stroke="#eee" stroke-width="1"/>
+      <text x="38" y="120" text-anchor="end" font-size="11" fill="#666">150亿</text>
+      <line x1="45" y1="116" x2="780" y2="116" stroke="#eee" stroke-width="1"/>
+      <text x="38" y="180" text-anchor="end" font-size="11" fill="#666">100亿</text>
+      <line x1="45" y1="176" x2="780" y2="176" stroke="#eee" stroke-width="1"/>
+      <text x="38" y="240" text-anchor="end" font-size="11" fill="#666">50亿</text>
+      <line x1="45" y1="236" x2="780" y2="236" stroke="#eee" stroke-width="1"/>
+      <text x="38" y="300" text-anchor="end" font-size="11" fill="#666">0亿</text>
+      <line x1="45" y1="296" x2="780" y2="296" stroke="#eee" stroke-width="1"/>
+
+      <!-- X轴标签 -->
+      <text x="120" y="335" text-anchor="middle" font-size="12" fill="#333">2021</text>
+      <text x="260" y="335" text-anchor="middle" font-size="12" fill="#333">2022</text>
+      <text x="400" y="335" text-anchor="middle" font-size="12" fill="#333">2023</text>
+      <text x="540" y="335" text-anchor="middle" font-size="12" fill="#333">2024</text>
+      <text x="680" y="335" text-anchor="middle" font-size="12" fill="#333">2025</text>
+
+      <!-- 营收柱状图 -->
+      <!-- 2021: 164.88亿 → 按200亿为顶，y位置: 300 - (164.88/200)*240 = 300 - 198 = 102 -->
+      <rect x="80" y="102" width="55" height="198" fill="#5C6BC0" rx="3" opacity="0.85"/>
+      <text x="107" y="96" text-anchor="middle" font-size="10" fill="#5C6BC0">164.88</text>
+      <!-- 2022: 161.18亿 → 300 - 193.4 = 106.6 -->
+      <rect x="225" y="106.6" width="55" height="193.4" fill="#5C6BC0" rx="3" opacity="0.85"/>
+      <text x="252" y="100.6" text-anchor="middle" font-size="10" fill="#5C6BC0">161.18</text>
+      <!-- 2023: 142.65亿 → 300 - 171.2 = 128.8 -->
+      <rect x="370" y="128.8" width="55" height="171.2" fill="#5C6BC0" rx="3" opacity="0.85"/>
+      <text x="397" y="123" text-anchor="middle" font-size="10" fill="#5C6BC0">142.65</text>
+      <!-- 2024: 148.27亿 → 300 - 177.9 = 122.1 -->
+      <rect x="515" y="122.1" width="55" height="177.9" fill="#5C6BC0" rx="3" opacity="0.85"/>
+      <text x="542" y="116" text-anchor="middle" font-size="10" fill="#5C6BC0">148.27</text>
+      <!-- 2025: 157.47亿 → 300 - 189 = 111 -->
+      <rect x="660" y="111" width="55" height="189" fill="#5C6BC0" rx="3" opacity="0.85"/>
+      <text x="687" y="105" text-anchor="middle" font-size="10" fill="#5C6BC0">157.47</text>
+
+      <!-- 净利润折线 (y2轴缩小) 按12亿为顶 -->
+      <!-- 为方便阅读，净利润X位置错开到柱右侧 -->
+      <!-- 2021: 7.75亿 → 位置 = 300 - (7.75/12)*240 = 300 - 155 = 145 -->
+      <!-- 2022: 6.59亿 → 300 - 131.8 = 168.2 -->
+      <!-- 2023: 6.45亿 → 300 - 129 = 171 -->
+      <!-- 2024: 9.30亿 → 300 - 186 = 114 -->
+      <!-- 2025: 11.36亿 → 300 - 227.2 = 72.8 -->
+
+      <!-- 利润折线右侧Y轴标签 -->
+      <text x="810" y="60" text-anchor="start" font-size="11" fill="#e53935">12亿</text>
+      <text x="810" y="120" text-anchor="start" font-size="11" fill="#e53935">9亿</text>
+      <text x="810" y="180" text-anchor="start" font-size="11" fill="#e53935">6亿</text>
+      <text x="810" y="240" text-anchor="start" font-size="11" fill="#e53935">3亿</text>
+      <text x="810" y="300" text-anchor="start" font-size="11" fill="#e53935">0亿</text>
+
+      <!-- 折线 + 点 -->
+      <polyline points="135,145 277,168.2 422,171 567,114 712,72.8" fill="none" stroke="#e53935" stroke-width="2.5" stroke-linejoin="round"/>
+      <circle cx="135" cy="145" r="5" fill="#e53935"/>
+      <circle cx="277" cy="168.2" r="5" fill="#e53935"/>
+      <circle cx="422" cy="171" r="5" fill="#e53935"/>
+      <circle cx="567" cy="114" r="5" fill="#e53935"/>
+      <circle cx="712" cy="72.8" r="5" fill="#e53935"/>
+
+      <!-- 净利润数值标注 -->
+      <text x="135" y="139" text-anchor="middle" font-size="9" fill="#e53935" font-weight="bold">7.75</text>
+      <text x="277" y="162" text-anchor="middle" font-size="9" fill="#e53935" font-weight="bold">6.59</text>
+      <text x="422" y="165" text-anchor="middle" font-size="9" fill="#e53935" font-weight="bold">6.45</text>
+      <text x="567" y="108" text-anchor="middle" font-size="9" fill="#e53935" font-weight="bold">9.30</text>
+      <text x="712" y="67" text-anchor="middle" font-size="9" fill="#e53935" font-weight="bold">11.36</text>
+
+      <!-- 图例 -->
+      <rect x="250" y="345" width="14" height="14" fill="#5C6BC0" rx="2"/>
+      <text x="268" y="356" font-size="11" fill="#555">营收（亿元）</text>
+      <line x1="370" y1="352" x2="396" y2="352" stroke="#e53935" stroke-width="2.5"/>
+      <circle cx="383" cy="352" r="3" fill="#e53935"/>
+      <text x="401" y="356" font-size="11" fill="#555">归母净利润（亿元）</text>
+    </svg>
+  </div>
+
+  <p style="font-size:0.85em;color:#666;text-align:center;">数据来源：公司年报（2021-2025）</p>
+</div>
+
+<!-- ========== 利润增速变化 ========== -->
+<div class="section">
+  <h2>利润增速变化趋势</h2>
+  <p>归母净利润同比增速（2021-2025 & 2026Q1）</p>
+  <div class="chart-container">
+    <svg viewBox="0 0 820 280" xmlns="http://www.w3.org/2000/svg" style="background:#fafafa;border-radius:8px;">
+      <!-- 标题 -->
+      <text x="410" y="25" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">归母净利润同比增速（%）</text>
+      <!-- 零线 -->
+      <line x1="50" y1="170" x2="780" y2="170" stroke="#ccc" stroke-width="1" stroke-dasharray="4,3"/>
+      <text x="42" y="174" text-anchor="end" font-size="10" fill="#999">0%</text>
+
+      <!-- 各年数值:
+        2021: -9.54% → y = 170 - ( -9.54 / 55 * 140 ) = 170 + 24.3 = 194.3
+        2022: -15.00% → 170 + 38.2 = 208.2
+        2023: -2.19% → 170 + 5.6 = 175.6
+        2024: +44.33% → 170 - (44.33/55*140) = 170 - 112.8 = 57.2
+        2025: +22.07% → 170 - 56.2 = 113.8
+        2026Q1: +35.35% → 170 - 90 = 80
+      -->
+
+      <!-- 柱状 -->
+      <rect x="72" y="194.3" width="60" height="0" fill="#ef5350" rx="2"/>
+      <rect x="72" y="170" width="60" height="24.3" fill="#ef5350" rx="2"/>
+      <text x="102" y="209" text-anchor="middle" font-size="10" fill="#ef5350">-9.5%</text>
+
+      <rect x="192" y="170" width="60" height="38.2" fill="#ef5350" rx="2"/>
+      <text x="222" y="223" text-anchor="middle" font-size="10" fill="#ef5350">-15.0%</text>
+
+      <rect x="312" y="170" width="60" height="5.6" fill="#ffa726" rx="2"/>
+      <text x="342" y="192" text-anchor="middle" font-size="10" fill="#ffa726">-2.2%</text>
+
+      <rect x="432" y="57.2" width="60" height="112.8" fill="#66bb6a" rx="2"/>
+      <text x="462" y="52" text-anchor="middle" font-size="10" fill="#2e7d32" font-weight="bold">+44.3%</text>
+
+      <rect x="552" y="113.8" width="60" height="56.2" fill="#66bb6a" rx="2"/>
+      <text x="582" y="108" text-anchor="middle" font-size="10" fill="#2e7d32" font-weight="bold">+22.1%</text>
+
+      <rect x="672" y="80" width="60" height="90" fill="#4caf50" rx="2"/>
+      <text x="702" y="74" text-anchor="middle" font-size="10" fill="#1b5e20" font-weight="bold">+35.4%</text>
+
+      <!-- X轴 -->
+      <text x="102" y="260" text-anchor="middle" font-size="11" fill="#333">2021</text>
+      <text x="222" y="260" text-anchor="middle" font-size="11" fill="#333">2022</text>
+      <text x="342" y="260" text-anchor="middle" font-size="11" fill="#333">2023</text>
+      <text x="462" y="260" text-anchor="middle" font-size="11" fill="#333">2024</text>
+      <text x="582" y="260" text-anchor="middle" font-size="11" fill="#333">2025</text>
+      <text x="702" y="260" text-anchor="middle" font-size="11" fill="#1a237e" font-weight="bold">2026Q1</text>
+    </svg>
+  </div>
+</div>
+
+<!-- ========== 2026年股价走势 ========== -->
+<div class="section">
+  <h2>2026年股价走势分析</h2>
+  <p>年初至今深科技股价呈「稳步爬升 → 加速拉升」态势，HBM概念持续催化</p>
+
+  <div class="chart-container">
+    <svg viewBox="0 0 820 340" xmlns="http://www.w3.org/2000/svg" style="background:#fafafa;border-radius:8px;">
+      <text x="410" y="25" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">2026年深科技股价走势（模拟K线示意）</text>
+
+      <!-- Y轴 -->
+      <text x="35" y="60" text-anchor="end" font-size="10" fill="#666">60</text>
+      <line x1="40" y1="56" x2="780" y2="56" stroke="#eee" stroke-width="1"/>
+      <text x="35" y="110" text-anchor="end" font-size="10" fill="#666">50</text>
+      <line x1="40" y1="106" x2="780" y2="106" stroke="#eee" stroke-width="1"/>
+      <text x="35" y="160" text-anchor="end" font-size="10" fill="#666">40</text>
+      <line x1="40" y1="156" x2="780" y2="156" stroke="#eee" stroke-width="1"/>
+      <text x="35" y="210" text-anchor="end" font-size="10" fill="#666">30</text>
+      <line x1="40" y1="206" x2="780" y2="206" stroke="#eee" stroke-width="1"/>
+      <text x="35" y="260" text-anchor="end" font-size="10" fill="#666">20</text>
+      <line x1="40" y1="256" x2="780" y2="256" stroke="#eee" stroke-width="1"/>
+      <text x="35" y="310" text-anchor="end" font-size="10" fill="#666">10</text>
+      <line x1="40" y1="306" x2="780" y2="306" stroke="#eee" stroke-width="1"/>
+
+      <!-- 模拟走势折线 -->
+      <!-- 1月:25 → 2月:26 → 3月:28 → 4月初:32 → 4/28年报:38 → 5月:42 → 5/26扩产:46 → 6月初:50 → 6月中:55 → 6/29:59 -->
+      <!-- Y映射: y = 310 - (price/60)*250 -->
+      <!-- 1月: 25 → 310-104=206 -->
+      <!-- 2月: 26 → 310-108=202 -->
+      <!-- 3月: 28 → 310-117=193 -->
+      <!-- 4月初: 32 → 310-133=177 -->
+      <!-- 4/28年报: 38 → 310-158=152 -->
+      <!-- 5月: 42 → 310-175=135 -->
+      <!-- 5/26扩产: 46 → 310-192=118 -->
+      <!-- 6月初: 50 → 310-208=102 -->
+      <!-- 6月中: 55 → 310-229=81 -->
+      <!-- 6/29: 59 → 310-246=64 -->
+
+      <!-- 填充区域 -->
+      <polygon points="70,206 145,202 220,193 295,177 370,152 445,135 520,118 595,102 670,81 745,64 745,306 70,306" fill="rgba(92,107,192,0.08)"/>
+
+      <!-- 折线 -->
+      <polyline points="70,206 145,202 220,193 295,177 370,152 445,135 520,118 595,102 670,81 745,64" fill="none" stroke="#5C6BC0" stroke-width="2.5" stroke-linejoin="round"/>
+
+      <!-- 关键点标注 -->
+      <circle cx="70" cy="206" r="3.5" fill="#5C6BC0"/>
+      <circle cx="370" cy="152" r="4" fill="#e53935"/>
+      <circle cx="520" cy="118" r="4" fill="#e53935"/>
+      <circle cx="745" cy="64" r="5" fill="#e53935"/>
+
+      <!-- 标注文字 -->
+      <text x="75" y="220" font-size="9" fill="#666">年初~25元</text>
+      <rect x="345" y="166" width="80" height="18" fill="#fff" rx="2" stroke="#e53935" stroke-width="0.5"/>
+      <text x="352" y="179" font-size="9" fill="#e53935">4/28 年报披露 ¥38</text>
+      <rect x="498" y="132" width="82" height="18" fill="#fff" rx="2" stroke="#e53935" stroke-width="0.5"/>
+      <text x="505" y="145" font-size="9" fill="#e53935">5/26 扩产公告 ¥46</text>
+      <rect x="710" y="55" width="75" height="18" fill="#fff" rx="2" stroke="#e53935" stroke-width="0.5"/>
+      <text x="715" y="68" font-size="9" fill="#e53935">6/29 涨停 ¥58.86</text>
+
+      <!-- X轴月份 -->
+      <text x="107" y="325" text-anchor="middle" font-size="10" fill="#666">1月</text>
+      <text x="257" y="325" text-anchor="middle" font-size="10" fill="#666">3月</text>
+      <text x="407" y="325" text-anchor="middle" font-size="10" fill="#666">5月</text>
+      <text x="595" y="325" text-anchor="middle" font-size="10" fill="#666">6月</text>
+
+      <!-- 图例 -->
+      <line x1="350" y1="338" x2="376" y2="338" stroke="#5C6BC0" stroke-width="2.5"/>
+      <text x="380" y="342" font-size="10" fill="#555">股价（元）</text>
+    </svg>
+  </div>
+
+  <div class="grid-2" style="margin-top:14px;">
+    <div>
+      <p><strong>走势阶段分析</strong></p>
+      <ul style="margin:6px 0 0 20px;font-size:0.9em;">
+        <li><strong>1-3月 稳步爬升：</strong> 存储周期上行预期推动，从25元升至28元</li>
+        <li><strong>4月 年报催化：</strong> 2025年报（净利+22%）超预期，跳涨至38元</li>
+        <li><strong>5月 扩产引爆：</strong> 14.7亿扩产公告涨停至42.75元，月内续涨至46元</li>
+        <li><strong>6月 HBM加速：</strong> HBM概念持续发酵，连创新高至58.86元</li>
+      </ul>
+    </div>
+    <div>
+      <p><strong>技术面信号</strong></p>
+      <ul style="margin:6px 0 0 20px;font-size:0.9em;">
+        <li>均线系统：<span class="tag tag-high">全面多头排列</span></li>
+        <li>RSI(14)：76.35 — <span class="tag tag-low">超买区间</span></li>
+        <li>MACD：正值区域，持续上行</li>
+        <li>52周涨幅：<strong>+208%</strong></li>
+        <li>年初至今涨幅：<strong>+135%</strong></li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 业绩预测 ========== -->
+<div class="section">
+  <h2>业绩预测</h2>
+  <p>基于机构一致预期及行业景气度判断</p>
+
+  <table>
+    <tr><th>指标</th><th>2025A</th><th>2026E</th><th>2027E</th><th>2028E</th></tr>
+    <tr>
+      <td><strong>营收（亿元）</strong></td>
+      <td>157.47</td>
+      <td><span class="tag tag-high">181.10</span></td>
+      <td>208.26</td>
+      <td>249.91</td>
+    </tr>
+    <tr>
+      <td><strong>营收增速</strong></td>
+      <td>+6.21%</td>
+      <td><span class="tag tag-high">+15.0%</span></td>
+      <td>+15.0%</td>
+      <td>+20.0%</td>
+    </tr>
+    <tr>
+      <td><strong>归母净利润（亿元）</strong></td>
+      <td>11.36</td>
+      <td><span class="tag tag-high">14.04~16.64</span></td>
+      <td>16.73</td>
+      <td>20.56</td>
+    </tr>
+    <tr>
+      <td><strong>EPS（元）</strong></td>
+      <td>0.73</td>
+      <td><span class="tag tag-high">0.89~1.06</span></td>
+      <td>1.06</td>
+      <td>1.31</td>
+    </tr>
+    <tr>
+      <td><strong>预测机构</strong></td>
+      <td>—</td>
+      <td>国泰海通 / 国投证券</td>
+      <td>国泰海通</td>
+      <td>国泰海通</td>
+    </tr>
+  </table>
+
+  <div class="insight-box success">
+    <strong>预测逻辑：</strong> 存储封测业务受益于存储涨价周期（DRAM合约价Q3预计再涨15-20%）和AI需求爆发（HBM3量产出货），预计2026年收入增速>25%；计量智能终端受益于海外电表渗透加速，维持稳健增长；EMS板块随昇腾AI服务器代工放量，预计温和复苏。综合毛利率有望从18.3%提升至20%+。
+  </div>
+
+  <h3>📈 2026H1业绩前瞻</h3>
+  <table>
+    <tr><th>指标</th><th>2026H1E</th><th>2025H1</th><th>同比变化</th></tr>
+    <tr><td>营收</td><td>~82亿元</td><td>74亿元</td><td><span class="tag tag-high">+~11%</span></td></tr>
+    <tr><td>归母净利润</td><td>~5.4亿元</td><td>~4.0亿元</td><td><span class="tag tag-high">+~35%</span></td></tr>
+    <tr><td>毛利率</td><td>~18.5%</td><td>~16.7%</td><td>+~1.8pct</td></tr>
+  </table>
+  <p style="font-size:0.85em;color:#666;">* 基于Q1实际数据及Q2行业景气度估算，仅供参考</p>
+</div>
+
+<!-- ========== 机构观点 ========== -->
+<div class="section">
+  <h2>机构观点汇总</h2>
+  <table>
+    <tr><th>机构</th><th>日期</th><th>评级</th><th>目标价</th><th>核心观点</th></tr>
+    <tr>
+      <td><strong>国泰海通</strong></td>
+      <td>2026-06-18</td>
+      <td><span class="tag tag-high">增持（首次）</span></td>
+      <td>51.76元</td>
+      <td>三大主业协同发力，先进制造平台价值凸显；预计2026-2028年归母净利润14.04/16.73/20.56亿元</td>
+    </tr>
+    <tr>
+      <td><strong>国投证券（马良）</strong></td>
+      <td>2026-06-12</td>
+      <td><span class="tag tag-high">买入</span></td>
+      <td>46.20元</td>
+      <td>密集扩产，加速第二曲线与主业形成协同效应；预测2026年净利润16.64亿元</td>
+    </tr>
+  </table>
+  <div class="insight-box warn">
+    <strong>⚠️ 重要提示：</strong> 当前股价（58.86元，2026.6.29）已超出上述机构目标价（46-52元），TTM市盈率约66倍，市场已将大量乐观预期提前反映到股价中。后续需要持续的高增速兑现来支撑当前估值。
+  </div>
+</div>
+
+<!-- ========== 催化剂 ========== -->
+<div class="section">
+  <h2>核心催化剂</h2>
+  <div class="grid-2">
+    <div class="insight-box success">
+      <strong>✅ HBM3量产放量</strong><br>
+      全球仅4家具备HBM3量产能力，深科技为内地唯一。HBM产线2026年中产能翻倍，有望创造十亿级营收新曲线。
+    </div>
+    <div class="insight-box success">
+      <strong>✅ 14.7亿扩产落地</strong><br>
+      半年内第二轮扩产（首轮7.4亿），两轮合计超22亿元，新增DRAM/NAND封测产能，预计2027年逐步投产。
+    </div>
+    <div class="insight-box">
+      <strong>✅ 存储涨价周期</strong><br>
+      DRAM合约价Q3预计再涨15-20%，NAND涨5-10%，涨价周期有望持续至2026年底。
+    </div>
+    <div class="insight-box">
+      <strong>✅ AI端侧+国产替代</strong><br>
+      华为昇腾服务器代工、长鑫/长江存储深度绑定、英伟达HBM认证供货，三重AI受益逻辑。
+    </div>
+    <div class="insight-box">
+      <strong>✅ 沛顿科技独立上市预期</strong><br>
+      核心子公司沛顿科技（存储封测主体）存在独立融资或上市预期，将成为重要价值重估催化剂。
+    </div>
+    <div class="insight-box">
+      <strong>✅ 央企平台优势</strong><br>
+      中国电子（CEC）旗下核心上市平台，获90亿元综合授信额度，政策与资金双重背书。
+    </div>
+  </div>
+</div>
+
+<!-- ========== 风险提示 ========== -->
+<div class="section">
+  <h2>风险提示</h2>
+  <div class="insight-box danger">
+    <strong>⚠️ 重要风险提示：</strong> 以下风险可能影响深科技后续走势
+  </div>
+  <ul style="margin:14px 0 0 22px;">
+    <li><strong>估值泡沫风险：</strong> TTM PE约66倍，前瞻PE约72倍，显著高于行业平均水平。股价58.86元已超越机构目标价（51.76元），一旦业绩不及预期，回调压力较大。</li>
+    <li><strong>自由现金流为负：</strong> 连续两季度自由现金流为负，利润尚未稳定转化为现金，对高估值品种而言是实质性缺口。</li>
+    <li><strong>存储周期波动：</strong> 存储芯片具有强周期属性，若全球存储价格进入下行周期，封测业务将受冲击。</li>
+    <li><strong>产能落地不确定性：</strong> 合计超22亿元扩产项目预计2027年才逐步投产，产能爬坡和客户订单匹配存在不确定性。</li>
+    <li><strong>HBM概念兑现风险：</strong> HBM业务尚未在财报中作为独立板块贡献显著利润，市场炒作可能先于实际业绩兑现。</li>
+    <li><strong>资产负债率提升：</strong> 扩产主要依赖银行贷款，预计资产负债率将提升4-5个百分点，增加财务费用。</li>
+    <li><strong>毛利率改善不及预期：</strong> EMS板块毛利率仅9.71%，若存储封测增速放缓，整体毛利率提升可能受阻。</li>
+  </ul>
+
+  <div class="disclaimer">
+    <strong>免责声明：</strong> 本报告仅供参考，不构成任何投资建议。数据来源于公开渠道及机构研报，可能存在滞后或误差。股市有风险，投资需谨慎。过往业绩不代表未来表现。
+  </div>
+</div>
+
+<!-- ========== 数据来源 ========== -->
+<div class="section">
+  <h2>数据来源</h2>
+  <ul style="margin-left:18px;font-size:0.9em;">
+    <li>深科技（000021.SZ）2025年年报、2026年一季报（巨潮资讯网）</li>
+    <li>国泰海通证券《深科技首次覆盖报告》（2026-06-18）</li>
+    <li>国投证券《深科技买入评级》（2026-06-12）</li>
+    <li>财联社《深科技拟14.7亿元扩大高端存储芯片封测产能》（2026-05-27）</li>
+    <li>界面新闻《重视资产负债率抬升，深科技再砸14.7亿扩产》</li>
+    <li>东方财富网、同花顺、富途牛牛等行情数据平台</li>
+    <li>熔鉴AI深科技研究报告（2026-06-25）</li>
+    <li>WSTS、SEMI等国际半导体组织数据</li>
+  </ul>
+</div>
+
+<div class="footer">
+  <p>Generated by Claude Code · 数据驱动 · 仅供参考</p>
+  <p style="margin-top:4px;">报告生成时间：2026-06-30</p>
+</div>
+
+</div>
+</body>
+</html>
